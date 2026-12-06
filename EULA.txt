@@ -1,0 +1,113 @@
+SHADEPLAY END USER LICENSE AGREEMENT
+
+Last updated: December 5, 2026
+
+This End User License Agreement ("Agreement") is between you and Cypher Systems ("we", "us")
+and covers the Shadeplay software, including its updates, documentation and any related files
+("Shadeplay"). By installing, copying or using Shadeplay you agree to this Agreement. If you do
+not agree, do not install or use Shadeplay.
+
+1. LICENSE
+
+1.1 We grant you a personal, non-exclusive, non-transferable, revocable license to install and
+use Shadeplay on computers that you own or control, for your own personal use, as long as you
+comply with this Agreement and, where Shadeplay is sold, have obtained it through an authorised
+seller.
+
+1.2 Shadeplay is licensed, not sold. We and our licensors keep all rights, title and interest
+in Shadeplay, including all intellectual property rights. All rights not expressly granted to
+you are reserved.
+
+2. RESTRICTIONS
+
+Except as this Agreement allows, or as applicable law permits despite this limitation, you may
+not:
+(a) copy, distribute, rent, lease, lend, sell, sublicense or otherwise transfer Shadeplay;
+(b) decompile, disassemble or reverse engineer Shadeplay, or try to obtain its source code;
+(c) modify Shadeplay or create derivative works from it;
+(d) remove or change any copyright, trademark or other notice in Shadeplay;
+(e) circumvent any licensing, activation or update mechanism;
+(f) use Shadeplay in a way that breaks any law, or the terms of service of a game, platform or
+    service you use with it.
+
+3. THIRD-PARTY COMPONENTS AND SERVICES
+
+3.1 Shadeplay includes components licensed by third parties under their own terms, listed in
+THIRD-PARTY-NOTICES.txt. Those terms apply to those components.
+
+3.2 Shadeplay can work with software and services from others, such as Steam, Xbox, Razer
+Synapse, OpenRGB, SignalRGB, OBS Studio, Streamlabs Desktop, Wallpaper Engine, Lively Wallpaper,
+Rainmeter and SteamGridDB. We do not control them and are not responsible for them. Your use of
+them is governed by their own terms. Game art shown in Shadeplay belongs to its respective
+owners.
+
+4. EFFECTS ON YOUR COMPUTER
+
+Shadeplay changes things on your computer while you use it, at your choice: it can darken
+monitors, change monitor brightness, contrast and colour settings over DDC/CI, change RGB
+lighting, switch the power plan, change a program's priority, pause or close other programs, and
+run commands you enter. If you turn on the phone companion, phones you pair can see what
+Shadeplay shows and, unless you turn that off, control it. Shadeplay tries to undo its changes
+when a session ends, and again after an unexpected stop, but cannot guarantee it. Closing
+programs can lose unsaved work. Some monitors do not handle these commands correctly. You use
+these features at your own risk.
+
+5. UPDATES
+
+Shadeplay can check for, download and install updates automatically; you can turn this off in
+its settings. Updates are covered by this Agreement unless they come with their own terms.
+
+6. PRIVACY
+
+Shadeplay has no account and no telemetry. It keeps its settings, play history and log on your
+computer. It connects to the internet only to check for updates and, if you add your own
+SteamGridDB key, to download game art by name. The phone companion, when you turn it on, can
+only be reached from your local network, and only by phones you pair. Problem reports are saved
+where you choose and are never sent by Shadeplay. See the privacy section of Shadeplay's
+documentation at https://github.com/jaimefhernando/Shadeplay-releases#privacy for details.
+
+7. NO WARRANTY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, SHADEPLAY IS PROVIDED "AS IS" AND "AS
+AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, AND THAT SHADEPLAY WILL BE
+ERROR-FREE OR UNINTERRUPTED.
+
+8. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, WE WILL NOT BE LIABLE FOR ANY INDIRECT,
+INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOSS OF DATA, PROFITS, GOODWILL OR
+USE, OR FOR DAMAGE TO HARDWARE, ARISING FROM OR RELATED TO SHADEPLAY, EVEN IF ADVISED OF THEIR
+POSSIBILITY. OUR TOTAL LIABILITY FOR ALL CLAIMS RELATED TO SHADEPLAY IS LIMITED TO THE AMOUNT YOU
+PAID FOR IT IN THE TWELVE MONTHS BEFORE THE CLAIM, OR 50 US DOLLARS (USD 50) IF YOU PAID
+NOTHING.
+
+Some jurisdictions do not allow these exclusions or limits, so some of them may not apply to
+you. Nothing in this Agreement limits rights you have as a consumer that cannot be limited by
+contract.
+
+9. TERMINATION
+
+This Agreement lasts until it ends. It ends automatically if you break it. You can end it at
+any time by uninstalling Shadeplay. When it ends you must stop using Shadeplay and delete it.
+Sections 2, 3, 4 and 7 to 11 continue to apply after it ends.
+
+10. GOVERNING LAW
+
+This Agreement is governed by the federal laws of the United Mexican States, without regard to
+their conflict of law rules. Any dispute arising from or related to this Agreement or Shadeplay
+will be resolved by the competent courts of Mexico City, Mexico, and you and we waive any other
+jurisdiction that may apply because of present or future domicile or any other reason. This
+does not take away any right you have as a consumer under the law of the place where you live,
+including the right to bring a claim before the consumer authorities or courts there.
+
+11. GENERAL
+
+This Agreement, together with any terms of the store you bought Shadeplay from, is the entire
+agreement between you and us about Shadeplay. If any part of it is found unenforceable, the rest
+remains in effect. If we do not enforce a provision, we do not waive it. We may update this
+Agreement; the version that comes with an update applies to that update.
+
+12. CONTACT
+
+Cypher Systems, hello@cyphersystemsapps.com
