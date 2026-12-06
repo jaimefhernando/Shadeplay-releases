@@ -34,6 +34,10 @@ Shadeplay has no account and no telemetry. Your settings, play history and log s
 (`%AppData%\Shadeplay`). It only goes online to check this page for updates and, if you add your
 own SteamGridDB key, to download game art by name.
 
+## License
+
+Shadeplay is proprietary software by Cypher Systems. Using it is covered by the [End User License Agreement](EULA.txt), which also ships with the app (Settings › About and updates) and is on [the website](https://shadeplay-cyphersystems.web.app/eula.html).
+
 ---
 
 This repository holds Shadeplay's downloads and issue tracker. Shadeplay is made by [Cypher Systems](https://cyphersystemsapps.dev/) · [hello@cyphersystemsapps.com](mailto:hello@cyphersystemsapps.com).
